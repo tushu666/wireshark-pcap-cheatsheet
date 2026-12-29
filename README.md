@@ -2,6 +2,8 @@
 
 A concise, copy-paste-ready reference for Wireshark display filters, BPF capture filters, `tshark` triage one-liners, and Windows Npcap diagnostics.
 
+![5 Wireshark Display Filters Cheat Card](wireshark_5_filters_card.png)
+
 ---
 
 ## Top 15 Wireshark Display Filters
@@ -77,6 +79,8 @@ If Wireshark opens with an empty capture interface list on Windows:
 ---
 
 ## Online Tools & Extended Guides
+
+![OpenPCAP Browser-Based PCAP Viewer](openpcap_viewer_ui.png)
 
 - [OpenPCAP Browser-Based PCAP Viewer](https://www.openpcap.com/viewer/) — Inspect `.pcap` / `.pcapng` files directly in your browser without installing software.
 - [Full Wireshark Filter Cheat Sheet (EN)](https://www.openpcap.com/wireshark/filter-cheat-sheet) — Extended display and capture filter reference with examples.
